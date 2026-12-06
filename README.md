@@ -17,6 +17,9 @@ The wheels are generated for the following platforms:
 | >= 3.7         | macOS            | x86_64, arm64         |
 | >= 3.7         | Windows          | x86_64                |
 
+Windows wheels are built with the MSYS2 UCRT64 toolchain and require
+Windows 10 or later (the UCRT runtime ships with the OS).
+
 ## Release Instructions
 
 1. Update the git tags and/or git commit IDs in `CMakeLists.txt` for:

@@ -12,11 +12,11 @@ endif()
 
 # Set Git tags for dependencies
 set(M_CLI2_TAG "7264878cdb1baff7323cc48596d829ccfe7751b8" CACHE STRING "Set git tag for M_CLI2")
-set(JONQUIL_TAG "4fbd4cf34d577c0fd25e32667ee9e41bf231ece8" CACHE STRING "Set git tag for jonquil")
+set(JONQUIL_TAG "191b6d8e4007b2d15f428aed26fe9d9a32aca3ca" CACHE STRING "Set git tag for jonquil")
 set(REGEX_TAG "1.1.2" CACHE STRING "Set git tag for Fortran-regex")
 set(SHLEX_TAG "2.0.1" CACHE STRING "Set git tag for fortran-shlex")
 set(TOMLF_TAG "d7b892b1d074b7cfc5d75c3e0eb36ebc1f7958c1" CACHE STRING "Set git tag for toml-f")
-set(FPM_VERSION "0.13.0" CACHE STRING "Set fpm version e.g. 8.0.0")
+set(FPM_VERSION "0.14.0" CACHE STRING "Set fpm version e.g. 8.0.0")
 set(FPM_TAG "v${FPM_VERSION}" CACHE STRING "Set git tag for fpm, default is v${FPM_VERSION}")
 
 set(BIN_NAME ${CMAKE_PROJECT_NAME})

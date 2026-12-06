@@ -22,6 +22,7 @@ The wheels are generated for the following platforms:
 1. Update the git tags and/or git commit IDs in `CMakeLists.txt` for:
    [`fpm`](https://github.com/fortran-lang/fpm.git),
    [`jonquil`](https://github.com/toml-f/jonquil.git),
+   [`toml-f`](https://github.com/toml-f/toml-f.git),
    [`M_CLI2`](https://github.com/urbanjost/M_CLI2.git),
    [`fortran-regex`](https://github.com/perazz/fortran-regex.git) and
    [`fortran-shlex`](https://github.com/perazz/fortran-shlex.git).
@@ -29,7 +30,7 @@ The wheels are generated for the following platforms:
 3. Commit the changes via a pull-request to `main` and ask one of the admins
    to merge it.
 4. Admins: Issue a new release on GitHub with the same version number as
-   in `pyproject.toml` using the prefix `v` e.g. `v0.1.0`.
+   in `CMakeLists.txt` using the prefix `v` e.g. `v0.1.0`.
 
 ## Development Instructions
 

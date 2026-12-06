@@ -15,6 +15,7 @@ set(M_CLI2_TAG "7264878cdb1baff7323cc48596d829ccfe7751b8" CACHE STRING "Set git 
 set(JONQUIL_TAG "4fbd4cf34d577c0fd25e32667ee9e41bf231ece8" CACHE STRING "Set git tag for jonquil")
 set(REGEX_TAG "1.1.2" CACHE STRING "Set git tag for Fortran-regex")
 set(SHLEX_TAG "2.0.0" CACHE STRING "Set git tag for fortran-shlex")
+set(TOMLF_TAG "d7b892b1d074b7cfc5d75c3e0eb36ebc1f7958c1" CACHE STRING "Set git tag for toml-f")
 set(FPM_VERSION "0.12.0" CACHE STRING "Set fpm version e.g. 8.0.0")
 set(FPM_TAG "v${FPM_VERSION}" CACHE STRING "Set git tag for fpm, default is v${FPM_VERSION}")
 
@@ -45,6 +46,13 @@ FetchContent_Declare(
 # see: https://gitlab.kitware.com/cmake/cmake/-/issues/20167
 # Case 1: Set before (applies to current scope and below)
 set_directory_properties(PROPERTIES EXCLUDE_FROM_ALL YES)
+
+FetchContent_Declare(
+  toml-f
+  GIT_REPOSITORY "https://github.com/toml-f/toml-f"
+  GIT_TAG ${TOMLF_TAG}
+  SOURCE_DIR "${CMAKE_BINARY_DIR}/dependencies/toml-f"
+)
 
 FetchContent_Declare(
   jonquil_src

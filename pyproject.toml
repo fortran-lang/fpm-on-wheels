@@ -37,7 +37,7 @@ build.verbose = true
 
 [[tool.scikit-build.overrides]]
 if.platform-system = "win32"
-cmake.args = ["-G", "MSYS Makefiles"]
+cmake.args = ["-G", "MSYS Makefiles", "-DCMAKE_EXE_LINKER_FLAGS=-static"]
 
 [tool.cibuildwheel]
 build = "cp311-*"

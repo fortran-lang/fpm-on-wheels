@@ -32,7 +32,7 @@ def run(cmd, **kwargs):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--repo", default="https://github.com/fortran-lang/fpm.git")
-    parser.add_argument("--tag", default="v0.12.0")
+    parser.add_argument("--tag", default="v0.13.0")
     args = parser.parse_args()
 
     test_dir = Path("fpm-test").resolve()
